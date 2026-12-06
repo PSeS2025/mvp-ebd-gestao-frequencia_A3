@@ -1,6 +1,11 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="MVP EBD API")
+from . import models  # noqa: F401
+from .database import Base, engine
+
+Base.metadata.create_all(bind=engine)
+
+app = FastAPI(title="MVP EBD — Gestão de Frequência")
 
 
 @app.get("/health")
