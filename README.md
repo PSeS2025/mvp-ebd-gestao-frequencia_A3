@@ -1,4 +1,3 @@
-# mvp-ebd-gestao-frequencia_A3
 # MVP EBD — Gestão de Frequência e Acompanhamento Pastoral
 
 Sistema web progressivo (**PWA Offline-First**) desenvolvido para otimizar o registro de frequência da Escola Bíblica Dominical (EBD) e automatizar alertas preventivos de evasão (gatilho de 3 faltas consecutivas), promovendo eficiência institucional (**ODS 16 — Meta 16.6**) e inclusão digital (**RT-A01**).
@@ -10,10 +9,11 @@ Sistema web progressivo (**PWA Offline-First**) desenvolvido para otimizar o reg
 - **Segurança e Privacidade:** Minimização de dados conforme a LGPD, controle de acesso por perfil (RBAC) e sanitização de entradas (RNF02).
 
 ## 🛠️ Tecnologias Utilizadas
-- **Back-end:** Python 3.12, FastAPI, SQLAlchemy (SQLite em modo WAL), Pydantic.
+- **Back-end:** Python, FastAPI, SQLAlchemy (SQLite em modo WAL), Pydantic.
 - **Front-end (PWA):** HTML5, CSS3 (Contraste ≥ 4.5:1 e alvos táteis ≥ 44x44px), JavaScript Vanilla, IndexedDB, Service Workers.
 
 ## 🚀 Como Executar Localmente
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/mvp-ebd-gestao-frequencia_A3.git](https://github.com/SEU-USUARIO/mvp-ebd-gestao-frequencia.git)
+   git clone https://github.com/PSeS2025/mvp-ebd-gestao-frequencia_A3.git
+   cd mvp-ebd-gestao-frequencia_A3
